@@ -2,8 +2,12 @@
    Caches the app shell so the floor opens offline after the first visit.
    Cache-first for static assets, network-first for navigations. */
 
-const VERSION = 'atrium-v1.0.0';
-const SHELL = ['./','./index.html','./manifest.webmanifest'];
+const VERSION = 'atrium-v1.1.0';
+const SHELL = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
