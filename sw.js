@@ -2,7 +2,7 @@
    Caches the app shell so the floor opens offline after the first visit.
    Cache-first for static assets, network-first for navigations. */
 
-const VERSION = 'atrium-v1.1.0';
+const VERSION = 'atrium-v1.2.0';
 const SHELL = [
   './',
   './index.html',
